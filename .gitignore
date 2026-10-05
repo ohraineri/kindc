@@ -1,0 +1,6 @@
+build/
+/kindc
+*.o
+*.d
+*.so
+__pycache__/
