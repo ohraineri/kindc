@@ -1,0 +1,2764 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kindc\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 15:26\n"
+"Language: \n"
+"X-Language-Name: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: src/main.c:154
+msgid "kindc: no TTF font found (set KINDC_FONT=/path/font.ttf)\n"
+msgstr ""
+
+#: src/main.c:164
+#, c-format
+msgid "kindc: failed to open font %s: %s\n"
+msgstr ""
+
+#: src/main.c:306 src/main.c:795
+msgid "Could not open the file"
+msgstr ""
+
+#: src/main.c:315 src/views/library.c:425
+#, c-format
+msgid "Unsupported file: %s"
+msgstr ""
+
+#: src/main.c:503
+#, c-format
+msgid ""
+"usage: %1$s [folder | file]\n"
+"       %1$s --plugins | --install-plugin FILE | --remove-plugin ID\n"
+"       %1$s --enable-plugin ID | --disable-plugin ID | --new-plugin NAME [FOLDER]\n"
+"       %1$s --habits | --enable-reminders [HH:MM] | --disable-reminders | --test-notification\n"
+"       %1$s --languages | --language CODE\n"
+"\n"
+"Without arguments, opens the library in $KINDC_DIR, ~/Books, the Documents folder or ~/Documents.\n"
+"Formats: PDF, EPUB, MOBI, FB2, CBZ, XPS, TXT and HTML.\n"
+"Plugins live in %2$s (see PLUGINS.md).\n"
+"Language: menu ⋯ › Language, kindc --language CODE or KINDC_LANG=en kindc.\n"
+"Press ? in the library or the reader to see the shortcuts.\n"
+msgstr ""
+
+#: src/main.c:523
+msgid "usage: kindc --new-plugin NAME [FOLDER]\n"
+msgstr ""
+
+#: src/main.c:531
+#, c-format
+msgid ""
+"Plugin created in %1$s\n"
+"\n"
+"  cd %2$s\n"
+"  make\n"
+"  make install\n"
+"\n"
+"Then open Kindc: menu ⋯ › Plugins.\n"
+msgstr ""
+
+#: src/main.c:541
+#, c-format
+msgid "Folder: %s\n"
+msgstr ""
+
+#: src/main.c:543
+msgid "No plugins installed.\n"
+msgstr ""
+
+#: src/main.c:548
+msgid "invalid"
+msgstr ""
+
+#: src/main.c:548
+msgid "enabled"
+msgstr ""
+
+#: src/main.c:548
+msgid "disabled"
+msgstr ""
+
+#: src/main.c:554
+#, c-format
+msgid "Installed: %s %s (%s)\n"
+msgstr ""
+
+#: src/main.c:564
+#, c-format
+msgid "plugin \"%s\" not found (see kindc --plugins)"
+msgstr ""
+
+#: src/main.c:570
+#, c-format
+msgid "Removed: %s\n"
+msgstr ""
+
+#: src/main.c:579
+#, c-format
+msgid "%s enabled\n"
+msgstr ""
+
+#: src/main.c:579
+#, c-format
+msgid "%s disabled\n"
+msgstr ""
+
+#: src/main.c:582
+#, c-format
+msgid "kindc: missing argument for %s\n"
+msgstr ""
+
+#: src/main.c:603
+#, c-format
+msgid "Today:           %s of %s%s\n"
+msgstr ""
+
+#: src/main.c:603
+msgid " (goal met)"
+msgstr ""
+
+#: src/main.c:605
+#, c-format
+msgid "Today:           %s\n"
+msgstr ""
+
+#: src/main.c:606
+#, c-format
+msgid "Streak:          %s (best: %d)%s\n"
+msgstr ""
+
+#: src/main.c:606 src/main.c:608 src/core/habits.c:238 src/core/habits.c:240
+#: src/views/habits_view.c:326 src/views/library_shell.c:278
+#, c-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/main.c:607
+msgid " - read today to keep it"
+msgstr ""
+
+#: src/main.c:608
+#, c-format
+msgid "Last 7 days:     %s on %s, %s\n"
+msgstr ""
+
+#: src/main.c:609 src/core/habits.c:239
+#, c-format
+msgid "%d page"
+msgid_plural "%d pages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/main.c:610 src/views/companions.c:162
+#, c-format
+msgid "%d book finished"
+msgid_plural "%d books finished"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/main.c:612
+#, c-format
+msgid "This year:       %s of %d\n"
+msgstr ""
+
+#: src/main.c:614
+#, c-format
+msgid "This year:       %s\n"
+msgstr ""
+
+#: src/main.c:615
+#, c-format
+msgid "Total:           %s, %s, %s\n"
+msgstr ""
+
+#: src/main.c:615 src/views/habits_view.c:75
+#, c-format
+msgid "%d book"
+msgid_plural "%d books"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/main.c:616 src/core/export.c:89 src/views/companions.c:364
+#: src/views/notebook.c:156 src/views/notebook.c:235
+#: src/views/reader_panels.c:96 src/views/reader_panels.c:669
+#, c-format
+msgid "%d highlight"
+msgid_plural "%d highlights"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/main.c:618
+#, c-format
+msgid "Reminder:        every day at %02d:%02d%s\n"
+msgstr ""
+
+#: src/main.c:619
+msgid " (only while Kindc is open)"
+msgstr ""
+
+#: src/main.c:621
+msgid "Reminder:        off (kindc --enable-reminders 20:00)\n"
+msgstr ""
+
+#: src/main.c:626
+#, c-format
+msgid "Achievements:    %d of %d\n"
+msgstr ""
+
+#: src/main.c:627
+#, c-format
+msgid "Language:        %s\n"
+msgstr ""
+
+#: src/main.c:634
+#, c-format
+msgid ""
+"\n"
+"More languages: copy a .po file to %s\n"
+msgstr ""
+
+#: src/main.c:647
+msgid "kindc: could not send the notification (gdbus, notify-send or dbus-send)\n"
+msgstr ""
+
+#: src/main.c:657
+#, c-format
+msgid "kindc: invalid time \"%s\" (use HH:MM)\n"
+msgstr ""
+
+#: src/main.c:688
+msgid "usage: kindc --language CODE (or auto)\n"
+msgstr ""
+
+#: src/main.c:697
+#, c-format
+msgid "kindc: language \"%s\" not available (see kindc --languages)\n"
+msgstr ""
+
+#: src/main.c:704
+#, c-format
+msgid "Language: %s\n"
+msgstr ""
+
+#: src/main.c:731
+#, c-format
+msgid "kindc: %s: invalid path\n"
+msgstr ""
+
+#: src/main.c:739
+#, c-format
+msgid "kindc: cannot read %s\n"
+msgstr ""
+
+#: src/main.c:747
+msgid "kindc: failed to start MuPDF\n"
+msgstr ""
+
+#: src/core/document.c:208
+msgid "Document"
+msgstr ""
+
+#: src/core/export.c:9
+msgid "Your Highlight"
+msgstr ""
+
+#: src/core/export.c:9
+msgid "Your Note"
+msgstr ""
+
+#: src/core/export.c:9
+msgid "Your Bookmark"
+msgstr ""
+
+#: src/core/export.c:12
+msgid "yellow"
+msgstr ""
+
+#: src/core/export.c:12
+msgid "blue"
+msgstr ""
+
+#: src/core/export.c:12
+msgid "pink"
+msgstr ""
+
+#: src/core/export.c:12
+msgid "orange"
+msgstr ""
+
+#: src/core/export.c:26
+#, c-format
+msgid ""
+"%s\r\n"
+"- %s on page %d | Added on %s\r\n"
+"\r\n"
+msgstr ""
+
+#: src/core/export.c:33
+#, c-format
+msgid ""
+"%s\r\n"
+"- %s on page %d | Added on %s\r\n"
+"\r\n"
+"%s\r\n"
+"==========\r\n"
+msgstr ""
+
+#: src/core/export.c:90 src/views/companions.c:365
+#: src/views/library_books.c:209 src/views/notebook.c:157
+#: src/views/notebook.c:236 src/views/reader_panels.c:97
+#: src/views/reader_panels.c:670
+#, c-format
+msgid "%d note"
+msgid_plural "%d notes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/core/export.c:91 src/views/companions.c:365 src/views/reader_panels.c:98
+#, c-format
+msgid "%d bookmark"
+msgid_plural "%d bookmarks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/core/export.c:98
+#, c-format
+msgid ""
+"**Highlight (%s)** — page %d · %s\n"
+"\n"
+"> "
+msgstr ""
+
+#: src/core/export.c:106
+#, c-format
+msgid ""
+"**Note:** %s\n"
+"\n"
+msgstr ""
+
+#: src/core/export.c:108
+#, c-format
+msgid ""
+"**Note** — page %d · %s\n"
+"\n"
+"%s\n"
+"\n"
+msgstr ""
+
+#: src/core/export.c:110
+#, c-format
+msgid ""
+"**Bookmark** — page %d · %s\n"
+"\n"
+msgstr ""
+
+#: src/core/habits.c:23 src/core/util.c:593 src/views/companions.c:94
+#: src/views/library_shell.c:273
+#, c-format
+msgid "%ld min"
+msgstr ""
+
+#: src/core/habits.c:25 src/core/util.c:595
+#, c-format
+msgid "%ld h %02ld min"
+msgstr ""
+
+#: src/core/habits.c:27
+#, c-format
+msgid "%ld h"
+msgstr ""
+
+#: src/core/habits.c:98
+msgid "First chapter"
+msgstr ""
+
+#: src/core/habits.c:98
+msgid "Read for the first time"
+msgstr ""
+
+#: src/core/habits.c:99
+msgid "Goal met"
+msgstr ""
+
+#: src/core/habits.c:99
+msgid "Meet your daily goal"
+msgstr ""
+
+#: src/core/habits.c:100
+msgid "Consistency"
+msgstr ""
+
+#: src/core/habits.c:100
+msgid "Meet your daily goal on 10 days"
+msgstr ""
+
+#: src/core/habits.c:101
+msgid "On a roll"
+msgstr ""
+
+#: src/core/habits.c:101
+msgid "Read 3 days in a row"
+msgstr ""
+
+#: src/core/habits.c:102
+msgid "One week"
+msgstr ""
+
+#: src/core/habits.c:102
+msgid "Read 7 days in a row"
+msgstr ""
+
+#: src/core/habits.c:103
+msgid "Habit formed"
+msgstr ""
+
+#: src/core/habits.c:103
+msgid "Read 30 days in a row"
+msgstr ""
+
+#: src/core/habits.c:104
+msgid "A hundred days"
+msgstr ""
+
+#: src/core/habits.c:104
+msgid "Read 100 days in a row"
+msgstr ""
+
+#: src/core/habits.c:105
+msgid "The end!"
+msgstr ""
+
+#: src/core/habits.c:105
+msgid "Finish a book"
+msgstr ""
+
+#: src/core/habits.c:106
+msgid "Avid reader"
+msgstr ""
+
+#: src/core/habits.c:106
+msgid "Finish 5 books"
+msgstr ""
+
+#: src/core/habits.c:107
+msgid "One a month"
+msgstr ""
+
+#: src/core/habits.c:107
+msgid "Finish 12 books"
+msgstr ""
+
+#: src/core/habits.c:108
+msgid "Living library"
+msgstr ""
+
+#: src/core/habits.c:108
+msgid "Finish 50 books"
+msgstr ""
+
+#: src/core/habits.c:109
+msgid "Ten hours"
+msgstr ""
+
+#: src/core/habits.c:109
+msgid "Read for 10 hours in total"
+msgstr ""
+
+#: src/core/habits.c:110
+msgid "A hundred hours"
+msgstr ""
+
+#: src/core/habits.c:110
+msgid "Read for 100 hours in total"
+msgstr ""
+
+#: src/core/habits.c:111
+msgid "Marathon"
+msgstr ""
+
+#: src/core/habits.c:111
+msgid "Read 2 hours in a single day"
+msgstr ""
+
+#: src/core/habits.c:112
+msgid "Highlighter"
+msgstr ""
+
+#: src/core/habits.c:112
+msgid "Make 10 highlights or notes"
+msgstr ""
+
+#: src/core/habits.c:113
+msgid "Annotator"
+msgstr ""
+
+#: src/core/habits.c:113
+msgid "Make 100 highlights or notes"
+msgstr ""
+
+#: src/core/habits.c:114
+msgid "Curious"
+msgstr ""
+
+#: src/core/habits.c:114
+msgid "Look up 25 words in the dictionary"
+msgstr ""
+
+#: src/core/habits.c:195
+msgid "Pick a book from your library and read a few pages."
+msgstr ""
+
+#: src/core/habits.c:199
+#, c-format
+msgid "Continue “%s” — %d%% read."
+msgstr ""
+
+#: src/core/habits.c:215
+#, c-format
+msgid "Keep your %d-day streak"
+msgid_plural "Keep your %d-day streak"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/core/habits.c:216
+#, c-format
+msgid "Read today so you don't lose your streak. %s"
+msgstr ""
+
+#: src/core/habits.c:218
+#, c-format
+msgid "%s left to reach your goal"
+msgstr ""
+
+#: src/core/habits.c:219
+#, c-format
+msgid "You've already read today; complete your %s daily goal. %s"
+msgstr ""
+
+#: src/core/habits.c:221
+msgid "Time to read"
+msgstr ""
+
+#: src/core/habits.c:223
+#, c-format
+msgid "Today's goal is %s. %s"
+msgstr ""
+
+#: src/core/habits.c:225
+#, c-format
+msgid "How about a few pages now? %s"
+msgstr ""
+
+#: src/core/habits.c:231
+#, c-format
+msgid "Your %d-day streak ends today"
+msgid_plural "Your %d-day streak ends today"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/core/habits.c:232
+#, c-format
+msgid "A few minutes of reading is enough to keep it. %s"
+msgstr ""
+
+#: src/core/habits.c:241
+msgid "Your reading week"
+msgstr ""
+
+#: src/core/habits.c:243
+#, c-format
+msgid "%s of reading on %s, %s. Current streak: %s."
+msgstr ""
+
+#: src/core/habits.c:245
+#, c-format
+msgid "%s of reading on %s, %s. Current streak: %s (your best)."
+msgstr ""
+
+#: src/core/notify.c:143
+msgid "Reminders turned off"
+msgstr ""
+
+#: src/core/notify.c:149
+msgid "could not find the Kindc executable"
+msgstr ""
+
+#: src/core/notify.c:154 src/plugin/plugins.c:750
+#, c-format
+msgid "could not create %s"
+msgstr ""
+
+#: src/core/notify.c:159 src/core/notify.c:173
+#, c-format
+msgid "could not write %s"
+msgstr ""
+
+#: src/core/notify.c:183 src/core/notify.c:197 src/views/habits_view.c:341
+#, c-format
+msgid "Daily reminder at %02d:%02d"
+msgstr ""
+
+#: src/core/notify.c:188
+msgid "systemd not found: reminders only appear while Kindc is open"
+msgstr ""
+
+#: src/core/notify.c:193
+msgid "could not enable the systemd timer; reminders only appear while Kindc is open"
+msgstr ""
+
+#: src/core/notify.c:279
+#, c-format
+msgid "Test notification. Current book: %s."
+msgstr ""
+
+#: src/core/notify.c:281
+msgid "Test notification."
+msgstr ""
+
+#: src/core/picker.c:132
+msgid "Books and documents"
+msgstr ""
+
+#: src/core/picker.c:133
+msgid "All files"
+msgstr ""
+
+#: src/core/util.c:14
+msgid "kindc: out of memory\n"
+msgstr ""
+
+#: src/core/util.c:521
+msgid "Sunday"
+msgstr ""
+
+#: src/core/util.c:521
+msgid "Monday"
+msgstr ""
+
+#: src/core/util.c:521
+msgid "Tuesday"
+msgstr ""
+
+#: src/core/util.c:521
+msgid "Wednesday"
+msgstr ""
+
+#: src/core/util.c:522
+msgid "Thursday"
+msgstr ""
+
+#: src/core/util.c:522
+msgid "Friday"
+msgstr ""
+
+#: src/core/util.c:522
+msgid "Saturday"
+msgstr ""
+
+#: src/core/util.c:523
+msgid "January"
+msgstr ""
+
+#: src/core/util.c:523
+msgid "February"
+msgstr ""
+
+#: src/core/util.c:523
+msgid "March"
+msgstr ""
+
+#: src/core/util.c:523
+msgid "April"
+msgstr ""
+
+#: src/core/util.c:523
+msgid "May"
+msgstr ""
+
+#: src/core/util.c:523
+msgid "June"
+msgstr ""
+
+#: src/core/util.c:524
+msgid "July"
+msgstr ""
+
+#: src/core/util.c:524
+msgid "August"
+msgstr ""
+
+#: src/core/util.c:524
+msgid "September"
+msgstr ""
+
+#: src/core/util.c:524
+msgid "October"
+msgstr ""
+
+#: src/core/util.c:524
+msgid "November"
+msgstr ""
+
+#: src/core/util.c:524
+msgid "December"
+msgstr ""
+
+#: src/core/util.c:529
+msgctxt "abbreviated month"
+msgid "Jan"
+msgstr ""
+
+#: src/core/util.c:530
+msgctxt "abbreviated month"
+msgid "Feb"
+msgstr ""
+
+#: src/core/util.c:531
+msgctxt "abbreviated month"
+msgid "Mar"
+msgstr ""
+
+#: src/core/util.c:532
+msgctxt "abbreviated month"
+msgid "Apr"
+msgstr ""
+
+#: src/core/util.c:533
+msgctxt "abbreviated month"
+msgid "May"
+msgstr ""
+
+#: src/core/util.c:534
+msgctxt "abbreviated month"
+msgid "Jun"
+msgstr ""
+
+#: src/core/util.c:535
+msgctxt "abbreviated month"
+msgid "Jul"
+msgstr ""
+
+#: src/core/util.c:536
+msgctxt "abbreviated month"
+msgid "Aug"
+msgstr ""
+
+#: src/core/util.c:537
+msgctxt "abbreviated month"
+msgid "Sep"
+msgstr ""
+
+#: src/core/util.c:538
+msgctxt "abbreviated month"
+msgid "Oct"
+msgstr ""
+
+#: src/core/util.c:539
+msgctxt "abbreviated month"
+msgid "Nov"
+msgstr ""
+
+#: src/core/util.c:540
+msgctxt "abbreviated month"
+msgid "Dec"
+msgstr ""
+
+#: src/core/util.c:547
+msgctxt "Sunday initial"
+msgid "S"
+msgstr ""
+
+#: src/core/util.c:548
+msgctxt "Monday initial"
+msgid "M"
+msgstr ""
+
+#: src/core/util.c:549
+msgctxt "Tuesday initial"
+msgid "T"
+msgstr ""
+
+#: src/core/util.c:550
+msgctxt "Wednesday initial"
+msgid "W"
+msgstr ""
+
+#: src/core/util.c:551
+msgctxt "Thursday initial"
+msgid "T"
+msgstr ""
+
+#: src/core/util.c:552
+msgctxt "Friday initial"
+msgid "F"
+msgstr ""
+
+#: src/core/util.c:553
+msgctxt "Saturday initial"
+msgid "S"
+msgstr ""
+
+#: src/core/util.c:560
+msgctxt "abbreviated weekday"
+msgid "Sun"
+msgstr ""
+
+#: src/core/util.c:561
+msgctxt "abbreviated weekday"
+msgid "Mon"
+msgstr ""
+
+#: src/core/util.c:562
+msgctxt "abbreviated weekday"
+msgid "Tue"
+msgstr ""
+
+#: src/core/util.c:563
+msgctxt "abbreviated weekday"
+msgid "Wed"
+msgstr ""
+
+#: src/core/util.c:564
+msgctxt "abbreviated weekday"
+msgid "Thu"
+msgstr ""
+
+#: src/core/util.c:565
+msgctxt "abbreviated weekday"
+msgid "Fri"
+msgstr ""
+
+#: src/core/util.c:566
+msgctxt "abbreviated weekday"
+msgid "Sat"
+msgstr ""
+
+#: src/core/util.c:575
+#, c-format
+msgid "%1$s, %3$s %2$d, %4$d %5$02d:%6$02d:%7$02d"
+msgstr ""
+
+#: src/core/util.c:584
+#, c-format
+msgid "%2$s %1$d, %3$d"
+msgstr ""
+
+#: src/core/util.c:591
+msgid "less than 1 min"
+msgstr ""
+
+#: src/plugin/plugins.c:47
+msgid "could not be loaded"
+msgstr ""
+
+#: src/plugin/plugins.c:52
+#, c-format
+msgid "does not export %s() — use KINDC_PLUGIN(...)"
+msgstr ""
+
+#: src/plugin/plugins.c:60
+#, c-format
+msgid "%s() returned NULL"
+msgstr ""
+
+#: src/plugin/plugins.c:65
+#, c-format
+msgid "built for API %d; this Kindc uses API %d"
+msgstr ""
+
+#: src/plugin/plugins.c:70
+msgid "invalid id (use lowercase letters, digits, - _ .)"
+msgstr ""
+
+#: src/plugin/plugins.c:123
+msgid "plugin initialization failed"
+msgstr ""
+
+#: src/plugin/plugins.c:221
+#, c-format
+msgid "another plugin already uses the id \"%s\""
+msgstr ""
+
+#: src/plugin/plugins.c:347
+msgid "Enabled"
+msgstr ""
+
+#: src/plugin/plugins.c:348
+msgid "Disabled"
+msgstr ""
+
+#: src/plugin/plugins.c:349
+msgid "Failed"
+msgstr ""
+
+#: src/plugin/plugins.c:350
+msgid "Invalid"
+msgstr ""
+
+#: src/plugin/plugins.c:423
+#, c-format
+msgid "%s is outside the plugins folder; disable it or delete %s"
+msgstr ""
+
+#: src/plugin/plugins.c:428
+#, c-format
+msgid "could not delete %s: %s"
+msgstr ""
+
+#: src/plugin/plugins.c:499
+#, c-format
+msgid "%s not found"
+msgstr ""
+
+#: src/plugin/plugins.c:505
+msgid "the folder does not contain plugin.so"
+msgstr ""
+
+#: src/plugin/plugins.c:505
+#, c-format
+msgid "%s is not a file"
+msgstr ""
+
+#: src/plugin/plugins.c:510
+msgid "expected a .so file"
+msgstr ""
+
+#: src/plugin/plugins.c:538
+#, c-format
+msgid "%s is already installed in %s"
+msgstr ""
+
+#: src/plugin/plugins.c:552
+#, c-format
+msgid "could not copy to %s: %s"
+msgstr ""
+
+#: src/plugin/plugins.c:740
+msgid "invalid name: use unaccented letters, digits and hyphens"
+msgstr ""
+
+#: src/plugin/plugins.c:746
+#, c-format
+msgid "%s already exists"
+msgstr ""
+
+#: src/plugin/plugins.c:768
+#, c-format
+msgid "failed to write to %s"
+msgstr ""
+
+#: src/ui/gfx.c:12 src/views/reader_panels.c:349
+msgid "White"
+msgstr ""
+
+#: src/ui/gfx.c:16 src/views/reader_panels.c:349
+msgid "Sepia"
+msgstr ""
+
+#: src/ui/gfx.c:20 src/views/reader_panels.c:349
+msgid "Green"
+msgstr ""
+
+#: src/ui/gfx.c:24 src/views/reader_panels.c:349
+msgid "Black"
+msgstr ""
+
+#: src/ui/gfx.c:37
+msgid "Yellow"
+msgstr ""
+
+#: src/ui/gfx.c:37
+msgid "Blue"
+msgstr ""
+
+#: src/ui/gfx.c:37
+msgid "Pink"
+msgstr ""
+
+#: src/ui/gfx.c:37
+msgid "Orange"
+msgstr ""
+
+#: src/ui/gfx.c:911 src/ui/gfx.c:911
+msgid "…"
+msgstr ""
+
+#: src/ui/gfx.c:1031
+#, c-format
+msgid "Theme: %s"
+msgstr ""
+
+#: src/ui/widgets.c:604
+msgid "OK"
+msgstr ""
+
+#: src/ui/widgets.c:608 src/ui/widgets.c:1132
+msgid "Cancel"
+msgstr ""
+
+#: src/ui/widgets.c:796 src/views/habits_view.c:80
+msgid "No"
+msgstr ""
+
+#: src/ui/widgets.c:796 src/views/habits_view.c:81
+msgid "Yes"
+msgstr ""
+
+#: src/ui/widgets.c:810
+msgid "Arrows ↑↓ choose · ←→ adjust"
+msgstr ""
+
+#: src/ui/widgets.c:1071 src/views/reader.c:853 src/views/reader_text.c:506
+msgid "Text copied"
+msgstr ""
+
+#: src/ui/widgets.c:1132
+msgid "Esc"
+msgstr ""
+
+#: src/views/companions.c:96
+#, c-format
+msgid "%ldh%02ld"
+msgstr ""
+
+#: src/views/companions.c:112 src/views/library.c:941
+#: src/views/reader_panels.c:845
+msgid "Reading insights"
+msgstr ""
+
+#: src/views/companions.c:112
+msgid "Your reading time is measured while you read"
+msgstr ""
+
+#: src/views/companions.c:118
+msgid "day in a row"
+msgid_plural "days in a row"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/companions.c:120
+msgid "best streak"
+msgstr ""
+
+#: src/views/companions.c:122
+msgid "finished this year"
+msgstr ""
+
+#: src/views/companions.c:125 src/views/companions.c:154
+msgid "today"
+msgstr ""
+
+#: src/views/companions.c:127
+msgid "last 7 days"
+msgstr ""
+
+#: src/views/companions.c:129
+msgid "pages this week"
+msgstr ""
+
+#: src/views/companions.c:132
+msgid "Minutes per day"
+msgstr ""
+
+#: src/views/companions.c:163
+#, c-format
+msgid "Total: %s · last 30 days: %s · %s"
+msgstr ""
+
+#: src/views/companions.c:198
+msgid "Learning"
+msgstr ""
+
+#: src/views/companions.c:198
+msgid "Mastered"
+msgstr ""
+
+#: src/views/companions.c:198
+msgid "All words"
+msgstr ""
+
+#: src/views/companions.c:217
+#, c-format
+msgid "%s · %d learning · %d mastered · showing: %s"
+msgstr ""
+
+#: src/views/companions.c:218
+#, c-format
+msgid "%d word"
+msgid_plural "%d words"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/companions.c:230
+msgid "✓ mastered · "
+msgstr ""
+
+#: src/views/companions.c:233
+#, c-format
+msgid ""
+"“%s” \n"
+"%s · looked up %d time"
+msgid_plural ""
+"“%s” \n"
+"%s · looked up %d times"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/companions.c:236
+#, c-format
+msgid "%s · looked up %d time"
+msgid_plural "%s · looked up %d times"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/companions.c:265
+msgid "Definition unavailable"
+msgstr ""
+
+#: src/views/companions.c:284
+#, c-format
+msgid "“%s” marked as mastered"
+msgstr ""
+
+#: src/views/companions.c:284
+#, c-format
+msgid "“%s” back to learning"
+msgstr ""
+
+#: src/views/companions.c:303 src/views/library.c:942
+#: src/views/reader_panels.c:846
+msgid "Vocabulary Builder"
+msgstr ""
+
+#: src/views/companions.c:304
+msgid "Enter definition · M mastered · Del delete · F filter"
+msgstr ""
+
+#: src/views/companions.c:306
+msgid "Words you look up in the dictionary while reading show up here, with the sentence they were in."
+msgstr ""
+
+#: src/views/companions.c:321 src/views/library.c:49 src/views/library.c:580
+msgid "Title"
+msgstr ""
+
+#: src/views/companions.c:322 src/views/library.c:49 src/views/library.c:580
+msgid "Author"
+msgstr ""
+
+#: src/views/companions.c:323
+msgid "Format"
+msgstr ""
+
+#: src/views/companions.c:326
+msgid "Pages"
+msgstr ""
+
+#: src/views/companions.c:330
+#, c-format
+msgid "%.1f MB"
+msgstr ""
+
+#: src/views/companions.c:332
+#, c-format
+msgid "%.0f KB"
+msgstr ""
+
+#: src/views/companions.c:333 src/views/reader_panels.c:383
+msgid "Size"
+msgstr ""
+
+#: src/views/companions.c:337 src/views/companions.c:340
+#: src/views/companions.c:342 src/views/library.c:49
+#: src/views/reader_panels.c:394
+msgid "Progress"
+msgstr ""
+
+#: src/views/companions.c:337 src/views/library.c:968
+msgid "Completed"
+msgstr ""
+
+#: src/views/companions.c:339
+#, c-format
+msgid "%d%% (page %d)"
+msgstr ""
+
+#: src/views/companions.c:342
+msgid "Not started"
+msgstr ""
+
+#: src/views/companions.c:346
+msgid "Reading time"
+msgstr ""
+
+#: src/views/companions.c:350
+msgid "Last read"
+msgstr ""
+
+#: src/views/companions.c:354
+msgid "Added on"
+msgstr ""
+
+#: src/views/companions.c:360
+msgid "Rating"
+msgstr ""
+
+#: src/views/companions.c:366
+msgid "Annotations"
+msgstr ""
+
+#: src/views/companions.c:371 src/views/library_shell.c:206
+msgid "Collections"
+msgstr ""
+
+#: src/views/companions.c:374
+msgid "File"
+msgstr ""
+
+#: src/views/companions.c:376 src/views/library.c:749
+#: src/views/reader_panels.c:843
+msgid "Book information"
+msgstr ""
+
+#: src/views/companions.c:381
+msgid ""
+"LIBRARY\n"
+"Arrows · PgUp/PgDn · Home/End — move\n"
+"Enter or click — open book · C — continue the current book\n"
+"Ctrl+O or + in the bar — add books (files or folders) · drop books on the window\n"
+". or right click — book menu (collections, read/unread, notes, info)\n"
+"/ or Ctrl+F — search (type straight into the bar; Esc clears)\n"
+"1–4 — All books, Books, Comics, Documents\n"
+"F — filter by status · S — sort · V — grid or list\n"
+"K — add the book to a collection · N — new collection\n"
+"L — mark as read/unread · Del — remove from library\n"
+"O — Notes and highlights from all books (X exports)\n"
+"G — Reading habits: daily goal, streak, yearly goal, achievements\n"
+"   Enter opens Goals and reminders · T sends a test notification\n"
+"I — book info · Shift+I — reading insights · W — vocabulary\n"
+"E — export all highlights to My Clippings.txt\n"
+"P — plugins (commands and manager) · drop a .so on the window to install\n"
+"M — theme · R — reload · F10 — menu · Esc — back/quit\n"
+msgstr ""
+
+#: src/views/companions.c:400
+msgid ""
+"READER\n"
+"→ · click on the right · swipe left — next page\n"
+"← · click on the left · swipe right — previous page\n"
+"Space · PgDn · ↑ ↓ · wheel — scroll (zoomed pages)\n"
+"Click in the center or at the top · Tab — show/hide menus\n"
+"Top right corner · B — bookmark page\n"
+"Press and hold · double click · Shift+drag — select text\n"
+"   Then: highlight in 4 colors, note, copy, dictionary, search\n"
+"Click a highlight — change color, edit note, delete\n"
+"T — table of contents · N — notes and highlights · O — page overview\n"
+"/ or Ctrl+F — search the book · F3 / Shift+F3 — next/previous\n"
+"G — go to page or % · Alt+← — back to previous position\n"
+"A — Aa: font, size, spacing, margins, alignment, theme, brightness and warm light\n"
+"+ − 0 · Ctrl+wheel — font size (EPUB) or zoom (PDF)\n"
+"W — fit width · C — crop margins (PDF)\n"
+"Click the footer — switch between page, location and time left\n"
+"D — dictionary for the selection · Ctrl+C — copy selection · I — info\n"
+"Ctrl+P — plugins · selection › Plugins — plugin commands for the passage\n"
+"M — theme · F/F11 — full screen · Esc/Q — library · Ctrl+Q — quit\n"
+msgstr ""
+
+#: src/views/companions.c:424 src/views/library.c:953
+#: src/views/reader_panels.c:849
+msgid "Shortcuts"
+msgstr ""
+
+#: src/views/habits_view.c:70 src/views/habits_view.c:77
+msgid "Off"
+msgstr ""
+
+#: src/views/habits_view.c:98
+msgid "Daily goal"
+msgstr ""
+
+#: src/views/habits_view.c:99
+msgid "Yearly goal"
+msgstr ""
+
+#: src/views/habits_view.c:100
+msgid "Daily reminder"
+msgstr ""
+
+#: src/views/habits_view.c:101
+msgid "Reminder time"
+msgstr ""
+
+#: src/views/habits_view.c:102
+msgid "Streak alert"
+msgstr ""
+
+#: src/views/habits_view.c:103
+msgid "Weekly summary"
+msgstr ""
+
+#: src/views/habits_view.c:105 src/views/habits_view.c:429
+#: src/views/habits_view.c:435
+msgid "Goals and reminders"
+msgstr ""
+
+#: src/views/habits_view.c:133
+msgid "TODAY"
+msgstr ""
+
+#: src/views/habits_view.c:140
+msgid "min"
+msgstr ""
+
+#: src/views/habits_view.c:144
+msgid "no goal"
+msgstr ""
+
+#: src/views/habits_view.c:146
+#, c-format
+msgid "of %ld min"
+msgstr ""
+
+#: src/views/habits_view.c:149 src/views/library_shell.c:271
+msgid "Goal met!"
+msgstr ""
+
+#: src/views/habits_view.c:153
+#, c-format
+msgid "%s to go"
+msgstr ""
+
+#: src/views/habits_view.c:155
+#, c-format
+msgid "%d pages this week"
+msgstr ""
+
+#: src/views/habits_view.c:164
+msgid "STREAK"
+msgstr ""
+
+#: src/views/habits_view.c:169
+msgid "day"
+msgid_plural "days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/habits_view.c:172
+msgid "Read today to keep it"
+msgstr ""
+
+#: src/views/habits_view.c:174
+#, c-format
+msgid "Best: %d day"
+msgid_plural "Best: %d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/habits_view.c:201
+#, c-format
+msgid "%d GOAL"
+msgstr ""
+
+#: src/views/habits_view.c:206
+#, c-format
+msgid "of %d book"
+msgid_plural "of %d books"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/habits_view.c:208
+msgid "book finished"
+msgid_plural "books finished"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/habits_view.c:212
+msgid "Set a goal in Goals and reminders"
+msgstr ""
+
+#: src/views/habits_view.c:220
+msgid "Goal reached!"
+msgstr ""
+
+#: src/views/habits_view.c:222
+msgid "On track"
+msgstr ""
+
+#: src/views/habits_view.c:224
+#, c-format
+msgid "%d book behind pace"
+msgid_plural "%d books behind pace"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/habits_view.c:238
+msgid "LAST 7 DAYS"
+msgstr ""
+
+#: src/views/habits_view.c:243
+#, c-format
+msgid "%d of 7 days with reading"
+msgstr ""
+
+#: src/views/habits_view.c:273
+msgid "Reading calendar"
+msgstr ""
+
+#: src/views/habits_view.c:313 src/views/habits_view.c:314
+msgid "Goal"
+msgstr ""
+
+#: src/views/habits_view.c:321 src/views/habits_view.c:322
+msgid "Less"
+msgstr ""
+
+#: src/views/habits_view.c:325
+#, c-format
+msgid "%s with reading · best day: %ld min"
+msgstr ""
+
+#: src/views/habits_view.c:343
+msgid "System notification, even when Kindc is closed"
+msgstr ""
+
+#: src/views/habits_view.c:344
+msgid "Shows up while Kindc is open"
+msgstr ""
+
+#: src/views/habits_view.c:345
+msgid " · streak-at-risk alert"
+msgstr ""
+
+#: src/views/habits_view.c:347
+msgid "Reading reminders are off"
+msgstr ""
+
+#: src/views/habits_view.c:348
+msgid "Get a notification every day to keep the habit"
+msgstr ""
+
+#: src/views/habits_view.c:350
+msgid "Settings"
+msgstr ""
+
+#: src/views/habits_view.c:350
+msgid "Turn on reminders"
+msgstr ""
+
+#: src/views/habits_view.c:353 src/views/habits_view.c:366
+msgid "Test"
+msgstr ""
+
+#: src/views/habits_view.c:380
+msgid "Achievements"
+msgstr ""
+
+#: src/views/habits_view.c:382
+#, c-format
+msgid "%d of %d"
+msgstr ""
+
+#: src/views/habits_view.c:402
+#, c-format
+msgid "Earned on %s"
+msgstr ""
+
+#: src/views/habits_view.c:428 src/views/library.c:939
+#: src/views/library_shell.c:219
+msgid "Reading habits"
+msgstr ""
+
+#: src/views/habits_view.c:441
+msgid "Today's goal is done. Nice work!"
+msgstr ""
+
+#: src/views/habits_view.c:442
+msgid "Read a few minutes today so you don't lose your streak."
+msgstr ""
+
+#: src/views/habits_view.c:443
+msgid "You've read today. Keep going until you reach your goal!"
+msgstr ""
+
+#: src/views/habits_view.c:444
+msgid "Small sessions every day build a big habit."
+msgstr ""
+
+#: src/views/habits_view.c:470
+msgid "No notification service found (gdbus/notify-send)"
+msgstr ""
+
+#: src/views/habits_view.c:474
+msgid "Test notification sent"
+msgstr ""
+
+#: src/views/habits_view.c:476
+msgid "Could not send the notification"
+msgstr ""
+
+#: src/views/habits_view.c:532
+#, c-format
+msgid "Daily goal met! Streak: %d day"
+msgid_plural "Daily goal met! Streak: %d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/habits_view.c:537
+#, c-format
+msgid "Achievement unlocked: %s"
+msgstr ""
+
+#: src/views/habits_view.c:539
+#, c-format
+msgid "%d achievements unlocked: %s"
+msgstr ""
+
+#: src/views/library.c:49 src/views/library.c:580
+msgid "Recent"
+msgstr ""
+
+#: src/views/library.c:50 src/views/reader_panels.c:72
+msgid "All"
+msgstr ""
+
+#: src/views/library.c:50 src/views/library_books.c:21
+msgid "Unread"
+msgstr ""
+
+#: src/views/library.c:50 src/views/library_books.c:21
+msgid "Reading"
+msgstr ""
+
+#: src/views/library.c:50 src/views/library_books.c:21
+msgid "Finished"
+msgstr ""
+
+#: src/views/library.c:421
+#, c-format
+msgid "%d book added to the library"
+msgid_plural "%d books added to the library"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/library.c:423
+msgid "Already in the library"
+msgstr ""
+
+#: src/views/library.c:427
+msgid "No books found"
+msgstr ""
+
+#: src/views/library.c:450 src/views/library_books.c:333
+#: src/views/library_books.c:359
+msgid "Add books"
+msgstr ""
+
+#: src/views/library.c:450
+msgid "Path to a file (PDF, EPUB, CBZ, MOBI…) or a folder"
+msgstr ""
+
+#: src/views/library.c:471 src/views/library.c:839
+msgid "The file chooser is already open"
+msgstr ""
+
+#: src/views/library.c:474
+msgid "Add books to the library"
+msgstr ""
+
+#: src/views/library.c:489
+#, c-format
+msgid "Could not open \"%s\""
+msgstr ""
+
+#: src/views/library.c:495 src/views/notebook.c:337
+msgid "Could not open the book"
+msgstr ""
+
+#: src/views/library.c:562
+msgid "Filter by status"
+msgstr ""
+
+#: src/views/library.c:579
+msgid "Sort by"
+msgstr ""
+
+#: src/views/library.c:580
+msgid "Reading progress"
+msgstr ""
+
+#: src/views/library.c:598 src/views/library_shell.c:47
+#: src/views/library_shell.c:51 src/views/library_shell.c:117
+msgid "View"
+msgstr ""
+
+#: src/views/library.c:599
+msgid "Grid"
+msgstr ""
+
+#: src/views/library.c:600
+msgid "List"
+msgstr ""
+
+#: src/views/library.c:614 src/views/library.c:766
+#, c-format
+msgid "The collection \"%s\" already exists"
+msgstr ""
+
+#: src/views/library.c:621 src/views/library.c:646
+#, c-format
+msgid "Added to \"%s\""
+msgstr ""
+
+#: src/views/library.c:623
+#, c-format
+msgid "Collection \"%s\" created"
+msgstr ""
+
+#: src/views/library.c:631 src/views/library.c:639
+msgid "New collection"
+msgstr ""
+
+#: src/views/library.c:631 src/views/library.c:639
+msgid "Collection name"
+msgstr ""
+
+#: src/views/library.c:646
+#, c-format
+msgid "Removed from \"%s\""
+msgstr ""
+
+#: src/views/library.c:653
+msgid "Add to collection"
+msgstr ""
+
+#: src/views/library.c:657 src/views/library.c:944
+msgid "New collection…"
+msgstr ""
+
+#: src/views/library.c:670
+msgid "Removed from library (the file was kept)"
+msgstr ""
+
+#: src/views/library.c:686 src/views/reader_panels.c:820
+msgid "Marked as unread"
+msgstr ""
+
+#: src/views/library.c:692 src/views/reader_panels.c:820
+msgid "Marked as read"
+msgstr ""
+
+#: src/views/library.c:701
+msgid "Progress cleared"
+msgstr ""
+
+#: src/views/library.c:709 src/views/notebook.c:347
+#: src/views/reader_panels.c:164 src/views/reader_panels.c:807
+#, c-format
+msgid "Notes exported to %s"
+msgstr ""
+
+#: src/views/library.c:711 src/views/notebook.c:349
+#: src/views/reader_panels.c:809
+msgid "Failed to export notes"
+msgstr ""
+
+#: src/views/library.c:714
+msgid "Remove this book from the library?"
+msgstr ""
+
+#: src/views/library.c:714 src/views/plugins_view.c:122
+#: src/views/plugins_view.c:188
+msgid "Remove"
+msgstr ""
+
+#: src/views/library.c:735 src/views/library.c:803
+msgid "Open"
+msgstr ""
+
+#: src/views/library.c:735 src/views/library.c:803 src/views/plugins_view.c:184
+msgid "Enter"
+msgstr ""
+
+#: src/views/library.c:736
+msgid "Add to collection…"
+msgstr ""
+
+#: src/views/library.c:737 src/views/reader_panels.c:841
+msgid "Mark as unread"
+msgstr ""
+
+#: src/views/library.c:737 src/views/reader_panels.c:841
+msgid "Mark as read"
+msgstr ""
+
+#: src/views/library.c:739
+msgid "Start over"
+msgstr ""
+
+#: src/views/library.c:742
+#, c-format
+msgid "Notes and highlights (%d)"
+msgstr ""
+
+#: src/views/library.c:746 src/views/reader_panels.c:844
+msgid "Export notes (Markdown)"
+msgstr ""
+
+#: src/views/library.c:751
+msgid "Remove from library"
+msgstr ""
+
+#: src/views/library.c:751 src/views/plugins_view.c:188
+msgid "Del"
+msgstr ""
+
+#: src/views/library.c:781
+msgid "Collection deleted (the books were kept)"
+msgstr ""
+
+#: src/views/library.c:792
+msgid "Rename collection"
+msgstr ""
+
+#: src/views/library.c:792
+msgid "New name"
+msgstr ""
+
+#: src/views/library.c:794
+msgid "Delete this collection?"
+msgstr ""
+
+#: src/views/library.c:794 src/views/reader_text.c:462
+msgid "Delete"
+msgstr ""
+
+#: src/views/library.c:804
+msgid "Rename…"
+msgstr ""
+
+#: src/views/library.c:805
+msgid "Delete collection"
+msgstr ""
+
+#: src/views/library.c:816
+msgid "Folder not found"
+msgstr ""
+
+#: src/views/library.c:820
+#, c-format
+msgid "%d book in %s"
+msgid_plural "%d books in %s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/library.c:825
+msgid "Library folder"
+msgstr ""
+
+#: src/views/library.c:825
+msgid "Path to the folder with books"
+msgstr ""
+
+#: src/views/library.c:842
+msgid "Choose the library folder"
+msgstr ""
+
+#: src/views/library.c:851
+msgid "Export failed"
+msgstr ""
+
+#: src/views/library.c:853
+#, c-format
+msgid "%d clipping exported to My Clippings.txt"
+msgid_plural "%d clippings exported to My Clippings.txt"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/library.c:871
+#, c-format
+msgid "%d book found"
+msgid_plural "%d books found"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/library.c:883
+#, c-format
+msgid "%d book restored"
+msgid_plural "%d books restored"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/library.c:893
+#, c-format
+msgid ""
+"Kindc uses dictionaries in StarDict format (.ifo, .idx, .dict or .dict.dz).\n"
+"\n"
+"Copy the dictionary folders to:\n"
+"%s\n"
+"\n"
+"~/.stardict/dic and /usr/share/stardict/dic are also read.\n"
+"\n"
+"When you double-click a word, or select it, the definition appears at the bottom of the screen and the word is added to the Vocabulary Builder."
+msgstr ""
+
+#: src/views/library.c:902
+msgid "Dictionaries"
+msgstr ""
+
+#: src/views/library.c:917
+#, c-format
+msgid "Language: %s"
+msgstr ""
+
+#: src/views/library.c:922
+msgid "Language"
+msgstr ""
+
+#: src/views/library.c:924
+#, c-format
+msgid "Automatic (%s)"
+msgstr ""
+
+#: src/views/library.c:936
+msgid "Add books…"
+msgstr ""
+
+#: src/views/library.c:937
+msgid "Change library folder…"
+msgstr ""
+
+#: src/views/library.c:940
+msgid "Goals and reminders…"
+msgstr ""
+
+#: src/views/library.c:941
+msgid "Shift+I"
+msgstr ""
+
+#: src/views/library.c:945
+msgid "Export highlights (My Clippings)"
+msgstr ""
+
+#: src/views/library.c:946
+msgid "Dictionaries…"
+msgstr ""
+
+#: src/views/library.c:947 src/views/reader_panels.c:847
+msgid "Plugins…"
+msgstr ""
+
+#: src/views/library.c:949
+msgid "Change theme"
+msgstr ""
+
+#: src/views/library.c:950
+msgid "Language…"
+msgstr ""
+
+#: src/views/library.c:951
+msgid "Reload"
+msgstr ""
+
+#: src/views/library.c:952
+msgid "Restore removed books"
+msgstr ""
+
+#: src/views/library.c:976
+msgid "New"
+msgstr ""
+
+#: src/views/library_books.c:20 src/views/library_shell.c:21
+msgid "All books"
+msgstr ""
+
+#: src/views/library_books.c:20 src/views/library_shell.c:21
+msgid "Books"
+msgstr ""
+
+#: src/views/library_books.c:20 src/views/library_shell.c:21
+msgid "Comics"
+msgstr ""
+
+#: src/views/library_books.c:20 src/views/library_shell.c:21
+msgid "Documents"
+msgstr ""
+
+#: src/views/library_books.c:183 src/views/library_books.c:203
+msgid "Unknown author"
+msgstr ""
+
+#: src/views/library_books.c:227 src/views/library_books.c:270
+msgid "Continue reading"
+msgstr ""
+
+#: src/views/library_books.c:247
+msgid "CONTINUE READING"
+msgstr ""
+
+#: src/views/library_books.c:259
+#, c-format
+msgid "%d%% read  ·  %s left for today's goal"
+msgstr ""
+
+#: src/views/library_books.c:261
+#, c-format
+msgid "%d%% read  ·  today's goal met"
+msgstr ""
+
+#: src/views/library_books.c:263
+#, c-format
+msgid "%d%% read"
+msgstr ""
+
+#: src/views/library_books.c:281 src/views/library_books.c:310
+#, c-format
+msgid "Results for “%s”"
+msgstr ""
+
+#: src/views/library_books.c:287 src/views/library_books.c:316
+#, c-format
+msgid "%d title"
+msgid_plural "%d titles"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/library_books.c:340 src/views/reader_panels.c:317
+msgid "No results"
+msgstr ""
+
+#: src/views/library_books.c:341
+msgid "Empty collection"
+msgstr ""
+
+#: src/views/library_books.c:342
+msgid "No books with this status"
+msgstr ""
+
+#: src/views/library_books.c:343
+msgid "Nothing in this category"
+msgstr ""
+
+#: src/views/library_books.c:344
+msgid "Your library is empty"
+msgstr ""
+
+#: src/views/library_books.c:345
+msgid "Try another title or author name"
+msgstr ""
+
+#: src/views/library_books.c:346
+msgid "Right-click a book and choose “Add to collection”"
+msgstr ""
+
+#: src/views/library_books.c:347
+msgid "Add files with Ctrl+O, drop books or folders on the window, or run:  kindc <folder | file>"
+msgstr ""
+
+#: src/views/library_shell.c:41 src/views/library_shell.c:114
+#, c-format
+msgid "Sort by: %s"
+msgstr ""
+
+#: src/views/library_shell.c:47 src/views/library_shell.c:57
+#: src/views/library_shell.c:115
+msgid "Filter"
+msgstr ""
+
+#: src/views/library_shell.c:99
+msgid "Search your notes"
+msgstr ""
+
+#: src/views/library_shell.c:99
+msgid "Search your library"
+msgstr ""
+
+#: src/views/library_shell.c:206 src/views/reader.c:634
+msgid "Library"
+msgstr ""
+
+#: src/views/library_shell.c:213 src/views/notebook.c:129
+#: src/views/reader_panels.c:190 src/views/reader_panels.c:832
+msgid "Notes and highlights"
+msgstr ""
+
+#: src/views/library_shell.c:229
+msgid "+ New collection"
+msgstr ""
+
+#: src/views/library_shell.c:268
+msgid "Today's reading"
+msgstr ""
+
+#: src/views/library_shell.c:271
+#, c-format
+msgid "%ld of %ld min"
+msgstr ""
+
+#: src/views/notebook.c:162
+msgid "No notes found"
+msgstr ""
+
+#: src/views/notebook.c:162
+msgid "No highlights yet"
+msgstr ""
+
+#: src/views/notebook.c:164
+msgid "Select a passage while reading to highlight it or add a note."
+msgstr ""
+
+#: src/views/notebook.c:187 src/views/notebook.c:228
+msgid "Export"
+msgstr ""
+
+#: src/views/notebook.c:269
+#, c-format
+msgid "%s  ·  Page %d  ·  %s"
+msgstr ""
+
+#: src/views/notebook.c:269 src/views/reader_text.c:306
+#: src/views/reader_text.c:457
+msgid "Note"
+msgstr ""
+
+#: src/views/notebook.c:269
+msgctxt "annotation kind"
+msgid "Highlight"
+msgstr ""
+
+#: src/views/plugins_view.c:36
+#, c-format
+msgid "Plugins folder: %s"
+msgstr ""
+
+#: src/views/plugins_view.c:47
+#, c-format
+msgid "%d installed"
+msgid_plural "%d installed"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/plugins_view.c:48
+#, c-format
+msgid "%d enabled"
+msgid_plural "%d enabled"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/plugins_view.c:65
+#, c-format
+msgid "by %s · "
+msgstr ""
+
+#: src/views/plugins_view.c:69
+#, c-format
+msgid ""
+"Error: %s\n"
+"%s"
+msgstr ""
+
+#: src/views/plugins_view.c:71
+msgid "No description."
+msgstr ""
+
+#: src/views/plugins_view.c:72
+msgid " · outside the plugins folder"
+msgstr ""
+
+#: src/views/plugins_view.c:80
+#, c-format
+msgid "%s cannot be loaded: %s"
+msgstr ""
+
+#: src/views/plugins_view.c:85
+#, c-format
+msgid "%s enabled"
+msgstr ""
+
+#: src/views/plugins_view.c:85
+#, c-format
+msgid "%s disabled"
+msgstr ""
+
+#: src/views/plugins_view.c:87
+#, c-format
+msgid "%s failed: %s"
+msgstr ""
+
+#: src/views/plugins_view.c:107
+#, c-format
+msgid "%s removed"
+msgstr ""
+
+#: src/views/plugins_view.c:121
+#, c-format
+msgid "Remove the plugin %s?"
+msgstr ""
+
+#: src/views/plugins_view.c:130
+msgid "library"
+msgstr ""
+
+#: src/views/plugins_view.c:130
+msgid "reader"
+msgstr ""
+
+#: src/views/plugins_view.c:130
+msgid "text selection"
+msgstr ""
+
+#: src/views/plugins_view.c:142
+msgid "This plugin adds no commands; it reacts to reading events."
+msgstr ""
+
+#: src/views/plugins_view.c:143
+msgid "Enable the plugin to see its commands."
+msgstr ""
+
+#: src/views/plugins_view.c:145
+msgid "Plugin commands"
+msgstr ""
+
+#: src/views/plugins_view.c:184
+msgid "Disable"
+msgstr ""
+
+#: src/views/plugins_view.c:184
+msgid "Enable"
+msgstr ""
+
+#: src/views/plugins_view.c:187
+msgid "Commands"
+msgstr ""
+
+#: src/views/plugins_view.c:192
+msgid "Open plugins folder"
+msgstr ""
+
+#: src/views/plugins_view.c:207
+msgid "Install plugin"
+msgstr ""
+
+#: src/views/plugins_view.c:207
+msgid "Path to a .so file or to a folder with plugin.so"
+msgstr ""
+
+#: src/views/plugins_view.c:213
+#, c-format
+msgid "Plugins reloaded: %d enabled"
+msgid_plural "Plugins reloaded: %d enabled"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/plugins_view.c:231 src/views/plugins_view.c:263
+#: src/views/reader_text.c:464
+msgid "Plugins"
+msgstr ""
+
+#: src/views/plugins_view.c:232
+msgid "Enter enable/disable · Del remove · I install · C commands · O folder · R reload"
+msgstr ""
+
+#: src/views/plugins_view.c:234
+msgid "No plugins installed. Drop a .so file on the window, press I to install, or copy it to the plugins folder (O opens the folder)."
+msgstr ""
+
+#: src/views/plugins_view.c:263
+msgid "Plugins for the selection"
+msgstr ""
+
+#: src/views/plugins_view.c:267
+msgid "Manage plugins…"
+msgstr ""
+
+#: src/views/plugins_view.c:281
+#, c-format
+msgid "Plugin %s %s installed and enabled%s"
+msgstr ""
+
+#: src/views/plugins_view.c:282
+msgid " · commands in the Plugins menu"
+msgstr ""
+
+#: src/views/plugins_view.c:284
+#, c-format
+msgid "Plugin not installed: %s"
+msgstr ""
+
+#: src/views/plugins_view.c:284
+msgid "unknown error"
+msgstr ""
+
+#: src/views/reader.c:18 src/views/reader_panels.c:65
+#: src/views/reader_panels.c:831
+msgid "Contents"
+msgstr ""
+
+#: src/views/reader.c:18 src/views/reader_panels.c:72
+msgid "Notes"
+msgstr ""
+
+#: src/views/reader.c:18 src/views/reader_panels.c:473
+msgid "Overview"
+msgstr ""
+
+#: src/views/reader.c:18 src/views/reader_panels.c:346
+msgid "Go to"
+msgstr ""
+
+#: src/views/reader.c:346
+msgid "No previous position"
+msgstr ""
+
+#: src/views/reader.c:351
+#, c-format
+msgid "Back to page %d"
+msgstr ""
+
+#: src/views/reader.c:361 src/views/reader_panels.c:656
+msgid "End of book"
+msgstr ""
+
+#: src/views/reader.c:371
+msgid "Beginning of book"
+msgstr ""
+
+#: src/views/reader.c:418
+#, c-format
+msgid "Font size: %g pt"
+msgstr ""
+
+#: src/views/reader.c:425
+#, c-format
+msgid "Zoom %d%%"
+msgstr ""
+
+#: src/views/reader.c:439
+msgid "Bookmark removed"
+msgstr ""
+
+#: src/views/reader.c:449
+msgid "Bookmark added"
+msgstr ""
+
+#: src/views/reader.c:481
+#, c-format
+msgid "Pages %d–%d of %d"
+msgstr ""
+
+#: src/views/reader.c:483 src/views/reader.c:671
+#, c-format
+msgid "Page %d of %d"
+msgstr ""
+
+#: src/views/reader.c:486
+#, c-format
+msgid "Location %ld of %ld%s"
+msgstr ""
+
+#: src/views/reader.c:492 src/views/reader.c:502
+msgid "Learning your reading speed…"
+msgstr ""
+
+#: src/views/reader.c:495
+#, c-format
+msgid "%s left in chapter"
+msgstr ""
+
+#: src/views/reader.c:505
+#, c-format
+msgid "%s left in book"
+msgstr ""
+
+#: src/views/reader.c:521
+msgid "Progress hidden"
+msgstr ""
+
+#: src/views/reader.c:660
+msgid "Aa"
+msgstr ""
+
+#: src/views/reader.c:673
+#, c-format
+msgid "Location %ld of %ld"
+msgstr ""
+
+#: src/views/reader.c:694
+#, c-format
+msgid "‹ Back to p. %d"
+msgstr ""
+
+#: src/views/reader.c:730
+msgid "Could not display this page"
+msgstr ""
+
+#: src/views/reader.c:917
+msgid "Fit width only applies to PDFs"
+msgstr ""
+
+#: src/views/reader.c:925
+msgid "Fit width"
+msgstr ""
+
+#: src/views/reader.c:925
+msgid "Whole page"
+msgstr ""
+
+#: src/views/reader.c:929
+msgid "Margin cropping only applies to PDFs"
+msgstr ""
+
+#: src/views/reader.c:935
+msgid "Margins cropped"
+msgstr ""
+
+#: src/views/reader.c:935
+msgid "Original margins"
+msgstr ""
+
+#: src/views/reader.c:945
+msgid "Select a word (double click or press and hold)"
+msgstr ""
+
+#: src/views/reader_panels.c:62
+msgid "This book has no table of contents"
+msgstr ""
+
+#: src/views/reader_panels.c:67
+msgid "Enter go · Esc close"
+msgstr ""
+
+#: src/views/reader_panels.c:72
+msgid "Highlights"
+msgstr ""
+
+#: src/views/reader_panels.c:72
+msgid "Bookmarks"
+msgstr ""
+
+#: src/views/reader_panels.c:95
+#, c-format
+msgid "%s · %s · %s · %s · filter: %s"
+msgstr ""
+
+#: src/views/reader_panels.c:121
+#, c-format
+msgid "Highlight (%s) · Page %d"
+msgstr ""
+
+#: src/views/reader_panels.c:124
+#, c-format
+msgid ""
+"“%s” \n"
+"Note: %s"
+msgstr ""
+
+#: src/views/reader_panels.c:129
+#, c-format
+msgid "Note · Page %d"
+msgstr ""
+
+#: src/views/reader_panels.c:134
+#, c-format
+msgid "Bookmark · Page %d"
+msgstr ""
+
+#: src/views/reader_panels.c:173 src/views/reader_text.c:536
+msgid "Removed"
+msgstr ""
+
+#: src/views/reader_panels.c:191
+msgid "Enter go · E edit note · Del delete · F filter · S export"
+msgstr ""
+
+#: src/views/reader_panels.c:193
+msgid "No notes yet. Press and hold (or double click) on the text to highlight, and use B to bookmark the page."
+msgstr ""
+
+#: src/views/reader_panels.c:216
+#, c-format
+msgid "Page %d · %s"
+msgstr ""
+
+#: src/views/reader_panels.c:218
+#, c-format
+msgid "Page %d"
+msgstr ""
+
+#: src/views/reader_panels.c:240
+#, c-format
+msgid "“%s” · %d result%s"
+msgid_plural "“%s” · %d results%s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/reader_panels.c:241
+msgid " (limit reached)"
+msgstr ""
+
+#: src/views/reader_panels.c:243
+#, c-format
+msgid "“%s” · searching… %d%% · %d result"
+msgid_plural "“%s” · searching… %d%% · %d results"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/reader_panels.c:245
+msgid "No results in this book."
+msgstr ""
+
+#: src/views/reader_panels.c:245
+msgid "Searching…"
+msgstr ""
+
+#: src/views/reader_panels.c:280 src/views/reader_panels.c:293
+#: src/views/reader_panels.c:833
+msgid "Search this book"
+msgstr ""
+
+#: src/views/reader_panels.c:281
+msgid "Enter go · F3 next result · Esc close"
+msgstr ""
+
+#: src/views/reader_panels.c:293
+msgid "Word or phrase (ignores accents and case)"
+msgstr ""
+
+#: src/views/reader_panels.c:317
+msgid "No more results in that direction"
+msgstr ""
+
+#: src/views/reader_panels.c:322
+#, c-format
+msgid "Result %d of %d%s"
+msgstr ""
+
+#: src/views/reader_panels.c:335
+#, c-format
+msgid "Invalid page (1–%d)"
+msgstr ""
+
+#: src/views/reader_panels.c:345
+#, c-format
+msgid "Page (1–%d) or percentage, e.g. 50%%"
+msgstr ""
+
+#: src/views/reader_panels.c:350 src/views/reader_panels.c:355
+msgid "Publisher"
+msgstr ""
+
+#: src/views/reader_panels.c:350
+msgid "Serif"
+msgstr ""
+
+#: src/views/reader_panels.c:350
+msgid "Sans serif"
+msgstr ""
+
+#: src/views/reader_panels.c:350
+msgid "Mono"
+msgstr ""
+
+#: src/views/reader_panels.c:351
+msgid "13.5 pt"
+msgstr ""
+
+#: src/views/reader_panels.c:353
+msgid "Compact"
+msgstr ""
+
+#: src/views/reader_panels.c:353
+msgid "Normal"
+msgstr ""
+
+#: src/views/reader_panels.c:353
+msgid "Spacious"
+msgstr ""
+
+#: src/views/reader_panels.c:354
+msgid "Narrow"
+msgstr ""
+
+#: src/views/reader_panels.c:354
+msgid "Medium"
+msgstr ""
+
+#: src/views/reader_panels.c:354
+msgid "Wide"
+msgstr ""
+
+#: src/views/reader_panels.c:355
+msgid "Justified"
+msgstr ""
+
+#: src/views/reader_panels.c:355
+msgid "Left"
+msgstr ""
+
+#: src/views/reader_panels.c:356
+msgid "Auto"
+msgstr ""
+
+#: src/views/reader_panels.c:356
+msgid "One"
+msgstr ""
+
+#: src/views/reader_panels.c:356
+msgid "Two"
+msgstr ""
+
+#: src/views/reader_panels.c:357 src/views/reader_panels.c:360
+msgid "Page"
+msgstr ""
+
+#: src/views/reader_panels.c:357
+msgid "Width"
+msgstr ""
+
+#: src/views/reader_panels.c:358
+msgid "Keep"
+msgstr ""
+
+#: src/views/reader_panels.c:358
+msgid "Crop"
+msgstr ""
+
+#: src/views/reader_panels.c:360
+msgid "Location"
+msgstr ""
+
+#: src/views/reader_panels.c:360
+msgid "Chapter"
+msgstr ""
+
+#: src/views/reader_panels.c:360
+msgid "Book"
+msgstr ""
+
+#: src/views/reader_panels.c:360
+msgid "Nothing"
+msgstr ""
+
+#: src/views/reader_panels.c:361
+msgid "Hide"
+msgstr ""
+
+#: src/views/reader_panels.c:361
+msgid "Show"
+msgstr ""
+
+#: src/views/reader_panels.c:380
+msgid "Theme"
+msgstr ""
+
+#: src/views/reader_panels.c:382
+msgid "Font"
+msgstr ""
+
+#: src/views/reader_panels.c:384
+msgid "Spacing"
+msgstr ""
+
+#: src/views/reader_panels.c:385
+msgid "Margins"
+msgstr ""
+
+#: src/views/reader_panels.c:386
+msgid "Alignment"
+msgstr ""
+
+#: src/views/reader_panels.c:388
+msgid "Fit"
+msgstr ""
+
+#: src/views/reader_panels.c:389
+msgid "White margins"
+msgstr ""
+
+#: src/views/reader_panels.c:391
+msgid "Pages on screen"
+msgstr ""
+
+#: src/views/reader_panels.c:392
+msgid "Brightness"
+msgstr ""
+
+#: src/views/reader_panels.c:393
+msgid "Warm light"
+msgstr ""
+
+#: src/views/reader_panels.c:395
+msgid "Clock"
+msgstr ""
+
+#: src/views/reader_panels.c:396 src/views/reader_panels.c:840
+msgid "Aa  Display"
+msgstr ""
+
+#: src/views/reader_panels.c:472
+#, c-format
+msgid "Page %d of %d · Enter opens · arrows move"
+msgstr ""
+
+#: src/views/reader_panels.c:657
+msgid "You've reached the end of this book."
+msgstr ""
+
+#: src/views/reader_panels.c:658
+msgid "How would you rate this book?"
+msgstr ""
+
+#: src/views/reader_panels.c:668
+#, c-format
+msgid "Reading time: %s · %s · %s"
+msgstr ""
+
+#: src/views/reader_panels.c:672
+msgid "Marked as finished in your library"
+msgstr ""
+
+#: src/views/reader_panels.c:674
+msgid "Keep reading"
+msgstr ""
+
+#: src/views/reader_panels.c:674 src/views/reader_panels.c:850
+msgid "Back to library"
+msgstr ""
+
+#: src/views/reader_panels.c:708 src/views/reader_panels.c:742
+#, c-format
+msgid "Rating: %d of 5"
+msgstr ""
+
+#: src/views/reader_panels.c:834
+msgid "Go to…"
+msgstr ""
+
+#: src/views/reader_panels.c:835
+msgid "Page overview"
+msgstr ""
+
+#: src/views/reader_panels.c:837
+msgid "Back to previous position"
+msgstr ""
+
+#: src/views/reader_panels.c:837
+msgid "Alt+←"
+msgstr ""
+
+#: src/views/reader_panels.c:839
+msgid "Remove bookmark"
+msgstr ""
+
+#: src/views/reader_panels.c:839
+msgid "Bookmark this page"
+msgstr ""
+
+#: src/views/reader_panels.c:847
+msgid "Ctrl+P"
+msgstr ""
+
+#: src/views/reader_panels.c:863
+msgid "Wrong password"
+msgstr ""
+
+#: src/views/reader_panels.c:863
+msgid "Could not open the document"
+msgstr ""
+
+#: src/views/reader_panels.c:875
+#, c-format
+msgid "Enter the password for %s"
+msgstr ""
+
+#: src/views/reader_panels.c:876
+msgid "Protected document"
+msgstr ""
+
+#: src/views/reader_text.c:272
+msgid "Note deleted"
+msgstr ""
+
+#: src/views/reader_text.c:278
+msgid "Note saved"
+msgstr ""
+
+#: src/views/reader_text.c:278
+msgid "Note removed"
+msgstr ""
+
+#: src/views/reader_text.c:282
+msgid "Note added"
+msgstr ""
+
+#: src/views/reader_text.c:293
+msgid "Could not open the link"
+msgstr ""
+
+#: src/views/reader_text.c:306
+msgid "Highlight"
+msgstr ""
+
+#: src/views/reader_text.c:306 src/views/reader_text.c:458
+msgid "Copy"
+msgstr ""
+
+#: src/views/reader_text.c:306
+msgid "See all"
+msgstr ""
+
+#: src/views/reader_text.c:342 src/views/reader_text.c:459
+msgid "Dictionary"
+msgstr ""
+
+#: src/views/reader_text.c:353
+#, c-format
+msgid "No dictionary installed. Copy StarDict dictionaries (.ifo/.idx/.dict) to %s"
+msgstr ""
+
+#: src/views/reader_text.c:357
+msgid "No definition found for this word."
+msgstr ""
+
+#: src/views/reader_text.c:457 src/views/reader_text.c:498
+#: src/views/reader_text.c:714
+msgid "Edit note"
+msgstr ""
+
+#: src/views/reader_text.c:460
+msgid "Search"
+msgstr ""
+
+#: src/views/reader_text.c:489
+msgid "Highlight added"
+msgstr ""
+
+#: src/views/reader_text.c:498
+msgid "New note"
+msgstr ""
+
+#: src/views/reader_text.c:499
+msgid "Shift+Enter new line · Enter saves"
+msgstr ""
+
+#: src/views/reader_text.c:695
+#, c-format
+msgid "Open %s?"
+msgstr ""
+
+#: src/views/reader_text.c:696
+msgid "Open in browser"
+msgstr ""
+
+#: src/views/reader_text.c:699
+#, c-format
+msgid "Page %d · Alt+← goes back"
+msgstr ""
+
+#: src/views/reader_text.c:714
+msgid "Shift+Enter new line · Enter saves · empty removes"
+msgstr ""
