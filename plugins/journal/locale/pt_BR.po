@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kindc\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 15:30\n"
+"Language: pt_BR\n"
+"X-Language-Name: Português (Brasil)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: plugins/journal/plugin.c:50
+#, c-format
+msgid "%ld min, pages %d–%d"
+msgstr "%ld min, páginas %d–%d"
+
+#: plugins/journal/plugin.c:51
+#, c-format
+msgid "Read *%s* (%s)"
+msgstr "Leu *%s* (%s)"
+
+#: plugins/journal/plugin.c:75
+#, c-format
+msgid "Highlight in *%s*: “%s”"
+msgstr "Destaque em *%s*: “%s”"
+
+#: plugins/journal/plugin.c:78
+#, c-format
+msgid "Note in *%s*: %s"
+msgstr "Nota em *%s*: %s"
+
+#: plugins/journal/plugin.c:81
+#, c-format
+msgid "Finished *%s*%s"
+msgstr "Terminou *%s*%s"
+
+#: plugins/journal/plugin.c:94 plugins/journal/plugin.c:115
+#: plugins/journal/plugin.c:172 plugins/journal/plugin.c:180
+msgid "Reading journal"
+msgstr "Diário de leitura"
+
+#: plugins/journal/plugin.c:94
+msgid "The journal is still empty. It records your sessions, highlights and notes."
+msgstr "O diário ainda está vazio. Ele registra suas sessões, destaques e notas."
+
+#: plugins/journal/plugin.c:112
+#, c-format
+msgid ""
+"File: %s\n"
+"\n"
+msgstr ""
+"Arquivo: %s\n"
+"\n"
+
+#: plugins/journal/plugin.c:126
+msgid "Open a book first"
+msgstr "Abra um livro primeiro"
+
+#: plugins/journal/plugin.c:152
+#, c-format
+msgid "No highlights or notes in %s yet."
+msgstr "Nenhum destaque ou nota em %s ainda."
+
+#: plugins/journal/plugin.c:153
+msgid "Book highlights"
+msgstr "Destaques do livro"
+
+#: plugins/journal/plugin.c:173
+msgid "Highlights in this book"
+msgstr "Destaques deste livro"
+
+#: plugins/journal/plugin.c:183
+msgid "Records sessions, highlights, notes and finished books in a Markdown journal."
+msgstr "Registra sessões, destaques, notas e livros concluídos em um diário Markdown."

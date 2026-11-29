@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kindc\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 15:30\n"
+"Language: \n"
+"X-Language-Name: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: plugins/journal/plugin.c:51
+#, c-format
+msgid "%ld min, pages %d–%d"
+msgstr ""
+
+#: plugins/journal/plugin.c:52
+#, c-format
+msgid "Read *%s* (%s)"
+msgstr ""
+
+#: plugins/journal/plugin.c:76
+#, c-format
+msgid "Highlight in *%s*: “%s”"
+msgstr ""
+
+#: plugins/journal/plugin.c:79
+#, c-format
+msgid "Note in *%s*: %s"
+msgstr ""
+
+#: plugins/journal/plugin.c:82
+#, c-format
+msgid "Finished *%s*%s"
+msgstr ""
+
+#: plugins/journal/plugin.c:95 plugins/journal/plugin.c:116
+#: plugins/journal/plugin.c:173 plugins/journal/plugin.c:181
+msgid "Reading journal"
+msgstr ""
+
+#: plugins/journal/plugin.c:95
+msgid "The journal is still empty. It records your sessions, highlights and notes."
+msgstr ""
+
+#: plugins/journal/plugin.c:113
+#, c-format
+msgid ""
+"File: %s\n"
+"\n"
+msgstr ""
+
+#: plugins/journal/plugin.c:127
+msgid "Open a book first"
+msgstr ""
+
+#: plugins/journal/plugin.c:153
+#, c-format
+msgid "No highlights or notes in %s yet."
+msgstr ""
+
+#: plugins/journal/plugin.c:154
+msgid "Book highlights"
+msgstr ""
+
+#: plugins/journal/plugin.c:174
+msgid "Highlights in this book"
+msgstr ""
+
+#: plugins/journal/plugin.c:184
+msgid "Records sessions, highlights, notes and finished books in a Markdown journal."
+msgstr ""
