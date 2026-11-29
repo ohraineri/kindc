@@ -1,0 +1,56 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kindc\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 15:30\n"
+"Language: \n"
+"X-Language-Name: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: plugins/wikipedia/plugin.c:50
+msgid "Select some text first"
+msgstr ""
+
+#: plugins/wikipedia/plugin.c:62
+msgid "Could not open the browser"
+msgstr ""
+
+#: plugins/wikipedia/plugin.c:84
+msgid "Use a language code such as en, pt or es"
+msgstr ""
+
+#: plugins/wikipedia/plugin.c:89
+#, c-format
+msgid "Wikipedia language: %s"
+msgstr ""
+
+#: plugins/wikipedia/plugin.c:95
+msgid "Wikipedia language"
+msgstr ""
+
+#: plugins/wikipedia/plugin.c:95
+msgid "Language code (en, pt, es, fr…)"
+msgstr ""
+
+#: plugins/wikipedia/plugin.c:100
+msgid "Wikipedia"
+msgstr ""
+
+#: plugins/wikipedia/plugin.c:101
+msgid "Translate"
+msgstr ""
+
+#: plugins/wikipedia/plugin.c:102
+msgid "Wikipedia language…"
+msgstr ""
+
+#: plugins/wikipedia/plugin.c:109
+msgid "Wikipedia and translation"
+msgstr ""
+
+#: plugins/wikipedia/plugin.c:112
+msgid "Looks up the selected text on Wikipedia or opens its translation in the browser."
+msgstr ""
