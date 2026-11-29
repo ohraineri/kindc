@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kindc\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 15:30\n"
+"Language: pt_BR\n"
+"X-Language-Name: Português (Brasil)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: plugins/word-count/plugin.c:32
+msgid "less than 1 min"
+msgstr "menos de 1 min"
+
+#: plugins/word-count/plugin.c:34
+#, c-format
+msgid "%.0f min"
+msgstr "%.0f min"
+
+#: plugins/word-count/plugin.c:36
+#, c-format
+msgid "%d h %02d min"
+msgstr "%d h %02d min"
+
+#: plugins/word-count/plugin.c:43
+#, c-format
+msgid "%d word"
+msgid_plural "%d words"
+msgstr[0] "%d palavra"
+msgstr[1] "%d palavras"
+
+#: plugins/word-count/plugin.c:44
+#, c-format
+msgid "%s · %d character"
+msgid_plural "%s · %d characters"
+msgstr[0] "%s · %d caractere"
+msgstr[1] "%s · %d caracteres"
+
+#: plugins/word-count/plugin.c:52
+msgid "Open a book first"
+msgstr "Abra um livro primeiro"
+
+#: plugins/word-count/plugin.c:74
+#, c-format
+msgid ""
+"Page %d of %d\n"
+"\n"
+"Words on this page: %d\n"
+"Characters on this page: %d\n"
+"Reading time for this page: %s\n"
+"\n"
+"Recent average: %.0f words per page\n"
+"Pages left: %d\n"
+"Estimate to the end: ~%.0f words, %s at %d words per minute"
+msgstr ""
+"Página %d de %d\n"
+"\n"
+"Palavras nesta página: %d\n"
+"Caracteres nesta página: %d\n"
+"Tempo de leitura da página: %s\n"
+"\n"
+"Média recente: %.0f palavras por página\n"
+"Páginas restantes: %d\n"
+"Estimativa até o fim: ~%.0f palavras, %s a %d palavras por minuto"
+
+#: plugins/word-count/plugin.c:82 plugins/word-count/plugin.c:95
+msgid "Word count"
+msgstr "Contador de palavras"
+
+#: plugins/word-count/plugin.c:87
+msgid "Count words"
+msgstr "Contar palavras"
+
+#: plugins/word-count/plugin.c:88
+msgid "Words on this page"
+msgstr "Palavras nesta página"
+
+#: plugins/word-count/plugin.c:98
+msgid "Counts the words in the selection and on the page and estimates the time to the end of the book."
+msgstr "Conta palavras da seleção e da página e estima o tempo até o fim do livro."
