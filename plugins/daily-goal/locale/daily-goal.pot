@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kindc\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 15:30\n"
+"Language: \n"
+"X-Language-Name: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: plugins/daily-goal/plugin.c:84
+#, c-format
+msgid "Daily goal met: %d page today!"
+msgid_plural "Daily goal met: %d pages today!"
+msgstr[0] ""
+msgstr[1] ""
+
+#: plugins/daily-goal/plugin.c:94
+#, c-format
+msgid ""
+"%s\n"
+"\n"
+"%d of %d pages today (%d%%)\n"
+"\n"
+"%s"
+msgstr ""
+
+#: plugins/daily-goal/plugin.c:95
+msgid "Goal met. Enjoy your reading!"
+msgstr ""
+
+#: plugins/daily-goal/plugin.c:95
+msgid "Only pages turned forward count."
+msgstr ""
+
+#: plugins/daily-goal/plugin.c:96 plugins/daily-goal/plugin.c:116
+#: plugins/daily-goal/plugin.c:122 plugins/daily-goal/plugin.c:130
+msgid "Daily goal"
+msgstr ""
+
+#: plugins/daily-goal/plugin.c:103
+msgid "Enter a number of pages between 1 and 2000"
+msgstr ""
+
+#: plugins/daily-goal/plugin.c:108
+#, c-format
+msgid "Daily goal: %d page"
+msgid_plural "Daily goal: %d pages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: plugins/daily-goal/plugin.c:116
+msgid "How many pages per day?"
+msgstr ""
+
+#: plugins/daily-goal/plugin.c:123
+msgid "Set daily goal…"
+msgstr ""
+
+#: plugins/daily-goal/plugin.c:133
+msgid "Sets a goal of pages per day and tells you when you reach it."
+msgstr ""
