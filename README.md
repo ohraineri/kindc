@@ -1,7 +1,76 @@
-# Kindc
+<p align="center">
+  <img src="docs/images/hero.png" alt="kindc: a calm, fast e-book reader for the Linux desktop" width="100%">
+</p>
 
-A desktop e-book reader written in C, in the spirit of dedicated e-readers. It uses **MuPDF** to open and lay out books and **SDL2** for the interface.
-Opens PDF, EPUB, MOBI, FB2, CBZ, XPS/OXPS, TXT and HTML.
+<p align="center">
+  <img src="https://img.shields.io/badge/language-C11-00599C.svg" alt="C11">
+  <img src="https://img.shields.io/badge/platform-Linux-FCC624.svg?logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/engine-MuPDF-C9302C.svg" alt="MuPDF">
+  <img src="https://img.shields.io/badge/UI-SDL2-1E90FF.svg" alt="SDL2">
+  <img src="https://img.shields.io/badge/i18n-en%20%7C%20pt__BR%20%7C%20es-6E56CF.svg" alt="Languages">
+  <img src="https://img.shields.io/badge/plugins-C%20API-2EA44F.svg" alt="Plugins">
+</p>
+
+<p align="center">
+  <b>Your books, your desk, no store.</b><br>
+  Kindc brings the quiet focus of a dedicated e-reader to the Linux desktop:<br>
+  a beautiful library, distraction-free reading, highlights that never get lost and a habit tracker that keeps you coming back.
+</p>
+
+<p align="center">
+  <a href="#build-and-run">Get started</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#shortcuts">Shortcuts</a> ·
+  <a href="PLUGINS.md">Write a plugin</a>
+</p>
+
+---
+
+## Why Kindc
+
+- **Native and light.** A single C binary on top of MuPDF and SDL2. It starts instantly, stays smooth on old laptops and needs no account or store.
+- **Every format on your disk.** PDF, EPUB, MOBI, FB2, CBZ, XPS/OXPS, TXT and HTML in one library, with covers, progress and collections.
+- **Made for long reading.** Reflowable text with real typography, four themes, warm light and a layout that remembers your place even when you change the font.
+- **Remember what you read.** Highlights in four colors, notes, an offline StarDict dictionary and a Vocabulary Builder, all exportable to Markdown or `My Clippings.txt`.
+- **Build the habit.** Daily goals, streaks, a yearly challenge, a reading calendar, achievements and desktop reminders that work even while the app is closed.
+- **Yours to extend.** A small, documented C plugin API, plus English, Portuguese and Spanish out of the box with drop-in `.po` translations.
+
+## Screenshots
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <strong>A library that feels like a bookshelf</strong><br>
+      <img src="docs/images/library.png" alt="Library with covers, progress and the Continue reading card">
+    </td>
+    <td align="center" width="50%">
+      <strong>Select a word, get the meaning</strong><br>
+      <img src="docs/images/reader.png" alt="Reader with a highlight, a note and the dictionary popup">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Make the page yours</strong><br>
+      <img src="docs/images/display.png" alt="Display settings: theme, font, size, spacing, margins and warm light">
+    </td>
+    <td align="center" width="50%">
+      <strong>Every highlight in one place</strong><br>
+      <img src="docs/images/notes.png" alt="Notes and highlights from every book">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Streaks, goals and a reading calendar</strong><br>
+      <img src="docs/images/habits.png" alt="Reading habits: daily goal, streak, yearly goal and calendar">
+    </td>
+    <td align="center" width="50%">
+      <strong>White, Sepia, Green and Black</strong><br>
+      <img src="docs/images/themes.png" alt="The four reading themes side by side">
+    </td>
+  </tr>
+</table>
+
+<p align="center"><em>All books and covers in the screenshots are generated demo content.</em></p>
 
 ## Dependencies (Debian/Ubuntu)
 
